@@ -51,9 +51,9 @@ MB VPN on PC: disabled. MB VPN on VPS: active (exit hop only).
 
 | End | Mechanism | Gap |
 |---|---|---|
-| PC (SSH) | Bat file loop (`C:\trifecta.bat`) | 5s |
-| VPS (cloudflared) | systemd `Restart=always` | 5s |
-| VPS (mbvpn) | Cron watchdog (`*/5 * * * *`) | 5min |
+| PC (SSH) | Bat file loop | 5s |
+| VPS (cloudflared) | systemd Restart=always | 5s |
+| VPS (mbvpn) | Cron watchdog | 5min |
 | PC (WARP) | WARP service auto-reconnect | N/A |
 
 ## Corp Blindness
@@ -71,7 +71,7 @@ MB VPN on PC: disabled. MB VPN on VPS: active (exit hop only).
 - WARP: Traffic and DNS UDP mode (PQ active)
 - Clash Verge: mixed-port 7890, SOCKS5 1080
 - SSH key: Ed25519, stored encrypted (RAR AES-256)
-- cloudflared.exe: ProxyCommand in `~/.ssh/config`
+- cloudflared.exe: ProxyCommand in ~/.ssh/config
 
 ## VPS Requirements
 
@@ -79,7 +79,7 @@ MB VPN on PC: disabled. MB VPN on VPS: active (exit hop only).
 - MB VPN Linux client (Homebrew, v0.2.1+)
 - UFW deny-in
 - Fail2ban
-- DNS: 1.1.1.1 (immutable, `chattr +i`)
+- DNS: 1.1.1.1 (immutable, chattr +i)
 
 ## Kill Switch
 
@@ -88,7 +88,7 @@ No fallback. No PT IP. No MEO. Full stop.
 
 ## Backup
 
-`vps-backup-03nov.tar.gz` (95KB) → local drives. 30-min rebuild if instance dies.
+vps-backup-03nov.tar.gz (95KB) → local drives. 30-min rebuild if instance dies.
 
 ## History
 
